@@ -210,7 +210,7 @@ export default defineNuxtConfig({
     sri: true,
   },
 
-  compatibilityDate: "2026-11-17",
+  compatibilityDate: "2026-11-20",
 
   scripts: {
     privacy: true,

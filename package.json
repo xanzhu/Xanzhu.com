@@ -28,7 +28,7 @@
     "@vueuse/core": "^15.0.0",
     "nuxt": "^4.6.4",
     "nuxt-security": "^2.7.0",
-    "vue": "^3.5.45",
+    "vue": "^3.5.46",
     "vue-router": "^5.5.1"
   },
   "devDependencies": {
@@ -41,6 +41,6 @@
     "lightningcss": "^1.33.0",
     "oxfmt": "^0.79.0",
     "unocss": "66.13.0",
-    "wrangler": "^4.165.0"
+    "wrangler": "^4.166.0"
   }
 }
