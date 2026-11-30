@@ -248,7 +248,7 @@ export default defineNuxtConfig({
       cssMinify: "lightningcss",
     },
     optimizeDeps: {
-      include: ["@vue/devtools-core", "@vue/devtools-kit", "@vueuse/core"],
+      include: ["@vue/devtools-kit", "@vueuse/core"],
     },
   },
 
