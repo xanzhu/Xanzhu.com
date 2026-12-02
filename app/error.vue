@@ -38,7 +38,7 @@ useHead({
 
 <template>
   <main
-    class="text-black font-sans m0 p4 bg-white flex flex-col-reverse min-h-dvh items-center justify-center dark:text-white dark:bg-black lg:flex-row"
+    class="text-black font-sans m0 p4 bg-white flex flex-col-reverse min-h-dvh items-center justify-center dark:text-neutral-100 dark:bg-black lg:flex-row"
   >
     <section class="max-w-lg">
       <h1 class="text-4xl tracking-wide font-semibold m0 sm:text-6xl lt-sm:text-center">
@@ -47,7 +47,7 @@ useHead({
       </h1>
 
       <div
-        class="core-ui text-neutral-800 mt5 p-3 core-border rounded-lg max-w-md dark:text-light-200 md:mt-15"
+        class="core-theme text-neutral-800 mt5 p-3 core-border rounded-lg max-w-md dark:text-light-200 md:mt-15"
       >
         <div
           class="mb-10 px-4 core-border rounded-lg bg-white flex items-center space-x-4 md:(mb-15 px5) dark:bg-black"

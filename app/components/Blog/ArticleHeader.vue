@@ -10,12 +10,12 @@ const { t } = useI18n();
 
 <template>
   <header>
-    <div class="mx-auto px-6 pb-5 max-w-5xl space-y-2 md:px-0">
+    <div class="mx-auto px-6 pb-5 max-w-5xl space-y-4 md:px-0">
       <span
         v-if="post.tag"
-        class="text-sm text-neutral-100 tracking-wide font-bold px4 py1 rounded-xs bg-black dark:(text-neutral-900 bg-white)"
-        >{{ post.tag }}</span
-      >
+        class="text-sm text-neutral-100 tracking-wide font-bold p2 px4 rounded-full bg-black dark:(text-neutral-900 bg-white)"
+        >{{ post.tag }}
+      </span>
       <h1
         class="text-3xl text-neutral-900 leading-tight font-semibold my-2 md:text-5xl dark:text-white"
       >
@@ -28,9 +28,6 @@ const { t } = useI18n();
         <span v-if="post.date">•</span>
         <LazyBlogReadTime :content="post" />
       </div>
-      <p class="text-base text-neutral-600 pt2 md:text-lg dark:text-neutral-400">
-        {{ post.description }}
-      </p>
       <div class="pt-2 aspect-video overflow-hidden">
         <NuxtImg
           v-if="post.img"

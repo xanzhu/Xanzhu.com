@@ -15,4 +15,5 @@ export interface Post {
     };
   };
   path?: string;
+  toc?: boolean;
 }

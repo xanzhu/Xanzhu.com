@@ -44,7 +44,7 @@ const hasLinks = computed(() => items.value.some((i) => i.data));
           class="group no-underline flex flex-col relative rounded-lg focus-visible:(outline-2 outline-offset-4)"
         >
           <div
-            class="rounded-lg bg-gray-100 h-[150px] w-[250px] relative overflow-hidden dark:bg-dark-800"
+            class="rounded-lg bg-neutral-100 h-[150px] w-[250px] relative overflow-hidden dark:bg-dark-800"
           >
             <NuxtImg
               v-if="nav.data.img"

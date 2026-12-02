@@ -49,7 +49,6 @@ function startObserving() {
         else visibleIds.delete(entry.target.id);
       }
 
-      // Topmost visible heading wins. If none are visible, keep the last one.
       const current = flattenedLinks.value.find((link) => visibleIds.has(link.id));
       if (current) activeSection.value = current.id;
     },
@@ -88,16 +87,13 @@ onBeforeUnmount(() => {
 });
 </script>
 <template>
-  <nav
-    class="m-4 p4 core-border rounded-xs md:(mx-auto max-w-xl) lg:(max-w-md)"
-    :aria-labelledby="tocHeadingId"
-  >
+  <nav class="m-4 md:(mx-auto max-w-xl) lg:(max-w-md)" :aria-labelledby="tocHeadingId">
     <header :id="tocHeadingId" class="mb-2 pb-2">
-      <p class="text-lg tracking-wide font-semibold m-0 text-center">
+      <p class="text-lg tracking-wide font-semibold">
         {{ t("common.article.toc") }}
       </p>
     </header>
-    <ul class="text-sm leading-tight flex flex-col gap-1" role="list">
+    <ul class="text-sm leading-tight flex flex-col gap-1 core-border rounded-sm p4" role="list">
       <li v-for="link of flattenedLinks" :key="link.id" :class="link.depth === 3 ? 'ml-4' : ''">
         <NuxtLink
           :href="`#${link.id}`"

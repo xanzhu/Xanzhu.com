@@ -75,15 +75,15 @@ useHead({ script: [{ type: "application/ld+json", innerHTML: jsonLd }] });
     <article class="text-inherit pb-2 md:(mb-12) sm:rounded-xs">
       <BlogArticleHeader :post="post" />
       <div class="flex flex-col-reverse justify-center lg:(flex-row gap10)">
+        <aside v-if="post.toc" class="mt2">
+          <BlogToc :links="post.body?.toc?.links ?? []" class="lg:top-20 lg:sticky" />
+        </aside>
         <div>
           <ContentRenderer
             :value="post"
             class="leading-normal mx-auto px-4 max-w-3xl prose md:px-0 dark:prose-invert"
           />
         </div>
-        <aside v-if="post.body?.toc?.links?.length" class="mt2">
-          <BlogToc :links="post.body?.toc?.links ?? []" class="lg:top-20 lg:sticky" />
-        </aside>
       </div>
       <div class="mt10 flex flex-col items-center justify-center">
         <hr class="core-ui core-border rounded-md op40 w-80%" />

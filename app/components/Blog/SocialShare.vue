@@ -68,7 +68,7 @@ const socials = computed(() => {
 
 <template>
   <div
-    class="core-theme mx-auto px-3 py-1.5 core-border rounded-full inline-flex gap-1 items-center"
+    class="bg-white dark:bg-black mx-auto px-3 py-1.5 core-border rounded-full inline-flex gap-1 items-center"
     role="group"
     :aria-label="t('common.sharing.title')"
   >
@@ -88,7 +88,7 @@ const socials = computed(() => {
       <span class="sr-only">{{ t(`common.sharing.${social.name}`) }}</span>
     </NuxtLink>
 
-    <div class="mx-1 bg-gray-300 h-4 w-px dark:bg-dark-400" aria-hidden="true" />
+    <div class="mx-1 bg-neutral-300 h-4 w-px dark:bg-dark-400" aria-hidden="true" />
 
     <button
       type="button"

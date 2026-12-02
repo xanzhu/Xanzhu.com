@@ -4,7 +4,7 @@ const { t } = useI18n();
 
 <template>
   <div
-    class="text-sm mt-6 p-4 border border-neutral-200 rounded-lg bg-neutral-100 dark:border-neutral-800 dark:bg-neutral-900"
+    class="text-sm mt-6 p-4 border border-neutral-200 rounded-lg bg-white dark:border-neutral-800 dark:bg-neutral-900"
   >
     <p class="text-sm text-neutral-900 font-medium m0 mb-2 dark:text-neutral-100">
       {{ t("common.article.changelog") }}
