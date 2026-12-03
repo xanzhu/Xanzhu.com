@@ -98,6 +98,7 @@ export default defineConfig<Wind4Theme>({
           "overflow-x": "auto",
           "background-color": "#f5f5f5",
           "border-radius": "8px",
+          border: "1px solid",
           "line-height": "1.6",
         },
 

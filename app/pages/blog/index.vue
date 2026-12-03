@@ -83,7 +83,7 @@ useHead({ script: [{ type: "application/ld+json", innerHTML: jsonLd }] });
             />
             <div class="text-black py2 h-auto space-y-2 dark:text-white">
               <div
-                class="space-x-2 children:(text-xs core-ui px4 py2 core-border rounded-md op80 inline-flex dark:op100)"
+                class="space-x-2 children:(text-xs core-ui px4 py2 core-border rounded-full op80 inline-flex dark:op100)"
               >
                 <UiDate v-if="article.date" :date="article.date" />
                 <p v-if="article.tag" class="m0">
@@ -95,9 +95,6 @@ useHead({ script: [{ type: "application/ld+json", innerHTML: jsonLd }] });
               >
                 {{ article.title }}
               </h2>
-              <p class="text-neutral-600 mt2 dark:text-neutral-300">
-                {{ article.description }}
-              </p>
             </div>
           </NuxtLinkLocale>
         </article>

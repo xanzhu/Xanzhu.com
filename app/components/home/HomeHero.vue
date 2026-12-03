@@ -49,7 +49,7 @@ const { data: featured } = await useAsyncData(`featuredArticles-${locale.value}`
             <div>
               <span
                 v-if="article.tag"
-                class="inline-block text-xs @md:text-sm uppercase core-border core-theme font-semibold p1 rounded-sm"
+                class="inline-block text-xs @md:text-sm uppercase core-border core-theme font-semibold py1 px4 rounded-sm"
                 :class="
                   index === 0
                     ? 'bg-black text-white dark:(bg-white text-black)'
