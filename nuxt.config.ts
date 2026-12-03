@@ -43,7 +43,6 @@ export default defineNuxtConfig({
     storageKey: "xanzhu-color-mode",
   },
 
-  // i18n V10
   i18n: {
     defaultLocale: "en",
     strategy: "prefix_except_default",
@@ -75,6 +74,7 @@ export default defineNuxtConfig({
     },
     experimental: {
       compactRoutes: true,
+      preserveScrollOnLocaleSwitch: true,
     },
   },
 
