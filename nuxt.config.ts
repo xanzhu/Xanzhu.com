@@ -180,6 +180,7 @@ export default defineNuxtConfig({
           "'self'",
           cdnUrl,
           "https://api.iconify.design",
+          "https://cloudflareinsights.com",
           ...(isDev ? ["ws://localhost:*"] : []),
         ],
         "frame-src": ["'self'", "https://www.youtube-nocookie.com"],
