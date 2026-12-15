@@ -1,4 +1,9 @@
 User-agent: *
+Content-signal: search=yes, ai-input=yes, ai-train=no, use=reference
+Allow: /
 Disallow: /health
+
+User-agent: __usage_ai-training
+Disallow: /
 
 Sitemap: https://xanzhu.com/sitemap_index.xml

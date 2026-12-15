@@ -43,7 +43,6 @@ export default defineNuxtConfig({
     storageKey: "xanzhu-color-mode",
   },
 
-  // i18n V10
   i18n: {
     defaultLocale: "en",
     strategy: "prefix_except_default",
@@ -68,13 +67,15 @@ export default defineNuxtConfig({
       },
     ],
     detectBrowserLanguage: {
-      useCookie: true,
-      cookieKey: "xanzhu-i18n",
+      useCookie: false,
       redirectOn: "root",
-      cookieSecure: true,
+      // Disabled 12/26
+      // cookieKey: "xanzhu-i18n",
+      // cookieSecure: true,
     },
     experimental: {
       compactRoutes: true,
+      preserveScrollOnLocaleSwitch: true,
     },
   },
 
@@ -102,18 +103,14 @@ export default defineNuxtConfig({
   routeRules: {
     "/**": {
       headers: {
-        "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400",
+        "Cache-Control": "public, max-age=0, must-revalidate, s-maxage=604800",
       },
     },
     "/_nuxt/**": {
-      headers: {
-        "Cache-Control": "public, max-age=31536000, immutable",
-      },
+      headers: { "Cache-Control": "public, max-age=31536000, immutable" },
     },
     "/images/**": {
-      headers: {
-        "Cache-Control": "public, max-age=2592000, stale-while-revalidate=86400, immutable",
-      },
+      headers: { "Cache-Control": "public, max-age=2592000, stale-while-revalidate=86400" },
     },
     "/health": {
       security: { headers: false },
@@ -165,16 +162,12 @@ export default defineNuxtConfig({
     headers: {
       contentSecurityPolicy: {
         "default-src": ["'self'"],
-        "script-src": ["'self'", "'strict-dynamic'", "'nonce-{{nonce}}'", "'wasm-unsafe-eval'"],
-        "style-src": [
-          "'self'",
-          isDev ? "'unsafe-inline'" : "'nonce-{{nonce}}'",
-          "https://*.xanzhu.com",
-        ],
+        "script-src": ["'self'", "'nonce-{{nonce}}'", "'strict-dynamic'", "'wasm-unsafe-eval'"],
+        "style-src": ["'self'", isDev ? "'unsafe-inline'" : "'nonce-{{nonce}}'", cdnUrl],
         "frame-ancestors": ["'self'"],
         "base-uri": "'none'",
-        "img-src": ["'self'", "data:", cdnUrl, "https://cdn.xanzhu.com", "https://i.ytimg.com"],
-        "media-src": ["'self'", "https://*.xanzhu.com", "https://www.apple.com"],
+        "img-src": ["'self'", "data:", cdnUrl, "https://i.ytimg.com"],
+        "media-src": ["'self'", cdnUrl, "https://www.apple.com"],
         "font-src": ["'self'", "data:"],
         "object-src": ["'none'"],
         "script-src-attr": [
@@ -186,8 +179,9 @@ export default defineNuxtConfig({
         "form-action": ["'self'"],
         "connect-src": [
           "'self'",
-          "https://cdn.xanzhu.com",
+          cdnUrl,
           "https://api.iconify.design",
+          "https://cloudflareinsights.com",
           ...(isDev ? ["ws://localhost:*"] : []),
         ],
         "frame-src": ["'self'", "https://www.youtube-nocookie.com"],
@@ -218,7 +212,7 @@ export default defineNuxtConfig({
     sri: true,
   },
 
-  compatibilityDate: "2026-11-17",
+  compatibilityDate: "2026-12-15",
 
   scripts: {
     privacy: true,
@@ -256,7 +250,7 @@ export default defineNuxtConfig({
       cssMinify: "lightningcss",
     },
     optimizeDeps: {
-      include: ["@vue/devtools-core", "@vue/devtools-kit", "@vueuse/core"],
+      include: ["@vue/devtools-kit", "@vueuse/core"],
     },
   },
 

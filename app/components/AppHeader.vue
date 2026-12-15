@@ -24,7 +24,7 @@ const sortedLocales = computed(() => {
     classes:
       locale.code === activeLocale.value
         ? "bg-black text-white dark:bg-white dark:text-black pointer-events-none"
-        : "text-black dark:text-white hover:bg-gray-200 dark:hover:bg-dark-600",
+        : "text-black dark:text-neutral-100 hover:bg-neutral-200 dark:hover:bg-neutral-700",
   }));
 });
 </script>

@@ -98,6 +98,7 @@ export default defineConfig<Wind4Theme>({
           "overflow-x": "auto",
           "background-color": "#f5f5f5",
           "border-radius": "8px",
+          border: "1px solid",
           "line-height": "1.6",
         },
 
@@ -220,14 +221,20 @@ export default defineConfig<Wind4Theme>({
           "background-color": "#1e1e1e",
           color: "#e5e7eb",
         },
+        ":lang(ko) .prose p:not(code, pre, kbd, samp), .prose :lang(ko) p:not(code, pre)": {
+          "line-height": "1.65",
+        },
+        ":lang(zh) .prose p:not(code, pre, kbd, samp), .prose :lang(zh) p:not(code, pre)": {
+          "line-height": "1.7",
+        },
       },
     }),
   ],
   transformers: [transformerVariantGroup(), transformerDirectives()],
   theme: {
     font: {
-      sans: "Noto Sans CJK KR, system-ui, sans-serif",
-      mono: "Google Sans Code, monospace",
+      sans: "system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+      mono: '"Google Sans Code", ui-monospace, SFMono-Regular, monospace',
     },
     colors: {
       brand: {
@@ -240,9 +247,27 @@ export default defineConfig<Wind4Theme>({
       },
     },
   },
+  preflights: [
+    {
+      layer: "preflights",
+      getCSS: () => `
+              :lang(ko) {
+                font-family: "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+                word-break: keep-all;
+                overflow-wrap: break-word;
+                line-height: 1.65;
+              }
+              :lang(zh), :lang(zh-CN), :lang(zh-Hans) {
+                font-family: "Noto Sans CJK SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+                overflow-wrap: break-word;
+                line-height: 1.7;
+              }
+            `,
+    },
+  ],
   shortcuts: {
-    "core-theme": "bg-element-light dark:(bg-element-dark text-white) text-black",
+    "core-theme": "bg-element-light dark:(bg-element-dark text-neutral-100) text-black",
     "core-border": "dark:b-dark-400 b-gray-300 b-1 b-solid ",
-    "core-ui": "dark:(bg-dark-900 text-white) bg-gray-100 text-black",
+    "core-ui": "dark:(bg-[#1c1c1c] text-neutral-100) bg-white text-black",
   },
 });
