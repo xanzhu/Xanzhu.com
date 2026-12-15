@@ -67,10 +67,11 @@ export default defineNuxtConfig({
       },
     ],
     detectBrowserLanguage: {
-      useCookie: true,
-      cookieKey: "xanzhu-i18n",
+      useCookie: false,
       redirectOn: "root",
-      cookieSecure: true,
+      // Disabled 12/26
+      // cookieKey: "xanzhu-i18n",
+      // cookieSecure: true,
     },
     experimental: {
       compactRoutes: true,
