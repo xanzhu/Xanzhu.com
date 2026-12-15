@@ -221,6 +221,12 @@ export default defineConfig<Wind4Theme>({
           "background-color": "#1e1e1e",
           color: "#e5e7eb",
         },
+        ":lang(ko) .prose p:not(code, pre, kbd, samp), .prose :lang(ko) p:not(code, pre)": {
+          "line-height": "1.65",
+        },
+        ":lang(zh) .prose p:not(code, pre, kbd, samp), .prose :lang(zh) p:not(code, pre)": {
+          "line-height": "1.7",
+        },
       },
     }),
   ],
@@ -243,6 +249,7 @@ export default defineConfig<Wind4Theme>({
   },
   preflights: [
     {
+      layer: "preflights",
       getCSS: () => `
               :lang(ko) {
                 font-family: "Noto Sans CJK KR", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
