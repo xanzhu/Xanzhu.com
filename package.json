@@ -39,7 +39,7 @@
     "@unocss/preset-wind4": "^66.14.0",
     "@x18n/core": "^0.2.0",
     "lightningcss": "^1.33.0",
-    "oxfmt": "^0.83.0",
+    "oxfmt": "^0.84.0",
     "unocss": "^66.14.0",
     "wrangler": "^4.173.1"
   }
