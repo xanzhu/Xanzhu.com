@@ -38,7 +38,7 @@
     "@iconify-json/ri": "^1.2.10",
     "@unocss/nuxt": "^66.14.0",
     "@unocss/preset-wind4": "^66.14.0",
-    "@x18n/core": "^0.2.0",
+    "@x18n/core": "^0.3.0",
     "lightningcss": "^1.33.0",
     "oxfmt": "^0.83.0",
     "unocss": "^66.14.0",
