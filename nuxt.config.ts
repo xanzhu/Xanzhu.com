@@ -150,6 +150,9 @@ export default defineNuxtConfig({
     },
   },
 
+  // Security Testing - TODO
+  // csp: true,
+
   // SECURITY
   security: {
     nonce: true,
@@ -212,7 +215,7 @@ export default defineNuxtConfig({
     sri: true,
   },
 
-  compatibilityDate: "2026-12-15",
+  compatibilityDate: "2026-12-24",
 
   scripts: {
     privacy: true,
@@ -237,6 +240,7 @@ export default defineNuxtConfig({
   experimental: {
     nitroAutoImports: true, // Temp fix problems with modules not supporting Nuxt 4.6 imports syntax
     typedPages: false, // Temp disabled waiting for correct method w i18n
+    buildCache: true,
   },
 
   // Experimental Vue Features

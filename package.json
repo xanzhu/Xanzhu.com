@@ -1,6 +1,6 @@
 {
   "name": "xanzhu.com",
-  "version": "3.0.19",
+  "version": "3.0.24",
   "private": true,
   "license": "MIT",
   "type": "module",
@@ -26,22 +26,22 @@
     "@nuxtjs/i18n": "^10.8.0",
     "@nuxtjs/sitemap": "^9.4.1",
     "@vueuse/core": "^15.1.0",
-    "nitro": "^3.0.261221-rc",
-    "nuxt": "^5.0.0-alpha.0",
+    "nitro": "^3.0.26122300",
+    "nuxt": "^5.0.0-alpha.1",
     "nuxt-security": "^2.7.0",
     "vue": "^3.5.48",
-    "vue-router": "^5.7.6"
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@iconify-json/line-md": "^1.2.16",
     "@iconify-json/lucide": "^1.2.169",
     "@iconify-json/ri": "^1.2.10",
-    "@unocss/nuxt": "^66.14.0",
-    "@unocss/preset-wind4": "^66.14.0",
-    "@x18n/core": "^0.2.0",
+    "@unocss/nuxt": "^66.15.0",
+    "@unocss/preset-wind4": "^66.15.0",
+    "@x18n/core": "^0.3.2",
     "lightningcss": "^1.33.0",
-    "oxfmt": "^0.83.0",
-    "unocss": "^66.14.0",
+    "oxfmt": "^0.84.0",
+    "unocss": "^66.15.0",
     "wrangler": "^4.177.0"
   }
 }
